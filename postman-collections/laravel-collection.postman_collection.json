@@ -1,0 +1,98 @@
+{
+  "info": {
+    "name": "Laravel Property API",
+    "_postman_id": "laravel-property-api",
+    "description": "CRUD API для моделі Property у Laravel",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET всі об'єкти нерухомості",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8002/api/properties",
+          "protocol": "http",
+          "host": ["127", "0", "0", "1"],
+          "port": "8002",
+          "path": ["api", "properties"]
+        }
+      }
+    },
+    {
+      "name": "GET один об'єкт за ID",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8002/api/properties/1",
+          "protocol": "http",
+          "host": ["127", "0", "0", "1"],
+          "port": "8002",
+          "path": ["api", "properties", "1"]
+        }
+      }
+    },
+    {
+      "name": "POST створити об'єкт нерухомості",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"3-кімнатна квартира на Київській\",\n  \"address\": \"м. Житомир, вул. Київська, 15\",\n  \"price\": 1850000,\n  \"area\": 78.5,\n  \"type\": \"apartment\"\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8002/api/properties",
+          "protocol": "http",
+          "host": ["127", "0", "0", "1"],
+          "port": "8002",
+          "path": ["api", "properties"]
+        }
+      }
+    },
+    {
+      "name": "PATCH оновити об'єкт нерухомості",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"price\": 1750000\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8002/api/properties/1",
+          "protocol": "http",
+          "host": ["127", "0", "0", "1"],
+          "port": "8002",
+          "path": ["api", "properties", "1"]
+        }
+      }
+    },
+    {
+      "name": "DELETE видалити об'єкт нерухомості",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8002/api/properties/1",
+          "protocol": "http",
+          "host": ["127", "0", "0", "1"],
+          "port": "8002",
+          "path": ["api", "properties", "1"]
+        }
+      }
+    }
+  ]
+}
